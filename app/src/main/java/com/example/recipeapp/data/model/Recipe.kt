@@ -1,0 +1,34 @@
+package com.example.recipeapp.data.model
+
+
+
+data class CookBook (
+    val recipes: List<Recipe>,
+    val total: Long,
+    val skip: Long,
+    val limit: Long
+)
+
+data class Recipe (
+    val id: Int,
+    val name: String,
+    val ingredients: List<String>,
+    val instructions: List<String>,
+    val prepTimeMinutes: Int,
+    val cookTimeMinutes: Int,
+   // val servings: Long,
+    val difficulty: Difficulty,
+   // val cuisine: String,
+  //  val caloriesPerServing: Long,
+  //  val tags: List<String>,
+   // val userID: Long,
+    val image: String,
+    val rating: Double,
+   // val reviewCount: Long,
+    val mealType: List<String>
+)
+
+enum class Difficulty {
+    Easy,
+    Medium
+}
